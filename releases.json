@@ -140,6 +140,39 @@
     "name": "FreeLauncher",
     "versions": [
       {
+        "version": "1.0.2",
+        "date": "2026-12-31",
+        "notes": {
+          "uk": [
+            "Лаунчер перевіряє під час запуску, чи є нова версія його самого, і пропонує її встановити.",
+            "Знаходить нові версії модів Pragmatico, Mob Backports і Reimagined Intro в усіх профілях і пропонує їх завантажити."
+          ],
+          "pl": [
+            "Launcher sprawdza przy starcie, czy jest jego nowa wersja, i proponuje instalację.",
+            "Znajduje nowe wersje modów Pragmatico, Mob Backports i Reimagined Intro we wszystkich profilach i proponuje ich pobranie."
+          ],
+          "en": [
+            "At start the launcher checks for a new version of itself and offers to install it.",
+            "It finds new versions of Pragmatico, Mob Backports and Reimagined Intro in all profiles and offers to download them."
+          ]
+        },
+        "zip": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/free-launcher-1.0.2/FreeLauncher.zip",
+          "size": 1667227,
+          "sha256": "2242b87158d56e2740ae362e23ba125e7ad88822eccb3781993552ed963b195f"
+        },
+        "jar": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/free-launcher-1.0.2/FreeLauncher.jar",
+          "size": 1777386,
+          "sha512": "847c4a04c222b7923873fdcd4bb368c01200b61300b0a063b363c5a671faf5c6ffb9c62f56b24a2a341e5213e92baf1a37f2d7157ae20c42228bc3f5a13b35f1"
+        },
+        "exe": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/free-launcher-1.0.2/FreeLauncher.exe",
+          "size": 20480,
+          "sha512": "4b9017760db1f95f0a80de3a3bb9307bb64b10230537c7c2e9ee71480e0cdfc9958469e44cfbf78796fe3938aa411922471403e0282926ace3c4d65bad3ab0c9"
+        }
+      },
+      {
         "version": "1.0.1",
         "date": "2026-11-29",
         "notes": {
