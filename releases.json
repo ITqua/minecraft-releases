@@ -6,6 +6,31 @@
     "minecraft": "1.20.1",
     "versions": [
       {
+        "version": "0.1.3",
+        "date": "2026-12-31",
+        "notes": {
+          "uk": [
+            "Смужка настрою Verity знову має попередній вигляд із кубиками, тепер у кольорі кулі."
+          ],
+          "pl": [
+            "Pasek nastroju Verity znów wygląda jak dawniej, z kostkami, teraz w kolorze kuli."
+          ],
+          "en": [
+            "Verity's mood bar has its earlier look with the cubes again, now in the ball's colour."
+          ]
+        },
+        "zip": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/pragmatico-0.1.3/pragmatico.zip",
+          "size": 20417947,
+          "sha256": "3a6f1f954d97514181730f67753b815836000c3bcb6793c1090d14aaf9360be2"
+        },
+        "jar": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/pragmatico-0.1.3/pragmatico-0.1.3.jar",
+          "size": 20639702,
+          "sha512": "faa6bb9d734b875f206a381ba0edee7b13c7b26d71ba45b34c268ac5f290c1d041a924962c53495ac2431a0a9700537eabab83879ecd974daa3feecf89553ea6"
+        }
+      },
+      {
         "version": "0.1.2",
         "date": "2026-12-31",
         "notes": {
