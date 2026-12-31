@@ -89,6 +89,16 @@
           "en": [
             "First release: the Sulfur Cube from Minecraft 26.2 for Forge 1.20.1."
           ]
+        },
+        "zip": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/mob-backports-1.0.0/mob-backports-forge-1.20.1.zip",
+          "size": 1402326,
+          "sha256": "84e082e74e5f6275562cde9f4a91d0a5dbd3f3f2892fab35df3272590978cac0"
+        },
+        "jar": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/mob-backports-1.0.0/mob-backports-forge-1.20.1-1.0.0.jar",
+          "size": 1470167,
+          "sha512": "b34cb06990ad7bb7ee195925c25e8237f1faff3d2594f85c1ed61c274a9da388c6b2e520ca938fa81317bc10bf3c5b4d27f80c9b08abb86124cbe1cec98be711"
         }
       }
     ]
