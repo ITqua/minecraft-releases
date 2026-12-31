@@ -1,0 +1,139 @@
+{
+  "pragmatico": {
+    "name": "Pragmatico",
+    "modId": "pragmatico",
+    "loader": "forge",
+    "minecraft": "1.20.1",
+    "versions": [
+      {
+        "version": "0.1.2",
+        "date": "2026-12-31",
+        "notes": {
+          "uk": [
+            "«Реагувати на інвентар» — тепер особисте налаштування кожного гравця. Воно працює і в мережевій грі, незалежно від налаштувань сервера.",
+            "Смужка настрою і смайлик над нею мають колір кулі.",
+            "Завдання можна відкласти: кнопкою у вікні приватної розмови або просто сказавши про це кулі. Прогрес і час зберігаються.",
+            "Щоб зайти на сервер із версією 0.1.2, потрібна версія 0.1.2 і в гравця."
+          ],
+          "pl": [
+            "„Reaguj na ekwipunek” to teraz osobiste ustawienie każdego gracza. Działa też w grze sieciowej, niezależnie od ustawień serwera.",
+            "Pasek nastroju i buźka nad nim mają kolor kuli.",
+            "Zadanie można odłożyć: przyciskiem w oknie prywatnej rozmowy albo mówiąc o tym kuli. Postęp i czas zostają zachowane.",
+            "Aby wejść na serwer z wersją 0.1.2, gracz też potrzebuje wersji 0.1.2."
+          ],
+          "en": [
+            "\"React to inventory\" is now each player's own setting. It also works in multiplayer, whatever the server settings are.",
+            "The mood bar and the face above it have the colour of the ball.",
+            "A quest can be postponed: with the button in the private talk window, or by telling the ball. Progress and time left are kept.",
+            "To join a 0.1.2 server, players need 0.1.2 too."
+          ]
+        }
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-11",
+        "notes": {
+          "uk": [
+            "Різдво (15–31 грудня): куля й череп носять шапку Санти та часом вигукують «Йо-хо-хо!». Ліхтарик підсвічує кулю, медове яблуко з Create повертає череп у кулю, кожна куля котиться як Verity й зупиняється обличчям до гравця.",
+            "Компаньйони різних гравців граються разом, коли нудьгують: квач, чехарда, дражнилки, танець.",
+            "Мод удвічі менший (~20 МБ): на macOS голос один раз докачує бібліотеки (~11 МБ) при першому використанні, тож потрібен інтернет."
+          ],
+          "pl": [
+            "Boże Narodzenie (15–31 grudnia): kula i czaszka noszą czapkę Mikołaja i czasem wołają „Ho-ho-ho!”. Latarka oświetla kulę, miodowe jabłko z Create zmienia czaszkę z powrotem w kulę, każda kula toczy się jak Verity i zatrzymuje się twarzą do gracza.",
+            "Towarzysze różnych graczy bawią się razem, gdy się nudzą: berek, skakanka przez plecy, przekomarzanie, taniec.",
+            "Mod jest o połowę mniejszy (~20 MB): na macOS głos raz pobiera biblioteki (~11 MB) przy pierwszym użyciu, więc potrzebny jest internet."
+          ],
+          "en": [
+            "Christmas (15–31 December): the ball and the skull wear a Santa hat and now and then shout \"Yo-ho-ho!\". The flashlight lights the ball, Create's honeyed apple turns the skull back into a ball, every ball rolls like Verity and stops facing the player.",
+            "Companions of different players play together when idle: tag, leapfrog, teasing, dance.",
+            "The mod is half the size (~20 MB): on macOS the voice downloads its libraries (~11 MB) once on first use, so it needs internet."
+          ]
+        }
+      },
+      {
+        "version": "0.1.0",
+        "date": "2026-12-04",
+        "notes": {
+          "uk": [
+            "Перший публічний реліз: куля-компаньйон, розмова через нейромережу, локальна озвучка та голосове введення, пам'ять, допомога в грі, форма Мортіті.",
+            "Музика: попросіть кулю зіграти пісню чи щось під настрій (текстом або голосом) — вона знайде трек на Jamendo, вдягне навушники й киватиме в такт; зупинити можна словами або власною клавішею."
+          ],
+          "pl": [
+            "Pierwsze publiczne wydanie: kula-towarzysz, rozmowa przez sieć neuronową, lokalny głos i rozpoznawanie mowy, pamięć, pomoc w grze, forma Mortity.",
+            "Muzyka: poproś kulę o piosenkę albo coś pod nastrój (tekstem lub głosem) — znajdzie utwór na Jamendo, założy słuchawki i będzie kiwać się w rytm; zatrzymasz ją słowami lub własnym klawiszem."
+          ],
+          "en": [
+            "First public release: the companion ball, LLM conversation, local voice and speech input, memory, in-game help, the Mortity form.",
+            "Music: ask the ball for a song or something for your mood (by text or voice) — it finds a track on Jamendo, puts on headphones and nods to the beat; stop it with words or your own hotkey."
+          ]
+        }
+      }
+    ]
+  },
+  "mob-backports": {
+    "name": "Mob Backports",
+    "modId": "backports",
+    "loader": "forge",
+    "minecraft": "1.20.1",
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-04",
+        "notes": {
+          "uk": [
+            "Перший випуск: Сіркокуб із Minecraft 26.2 для Forge 1.20.1."
+          ],
+          "pl": [
+            "Pierwsze wydanie: Kostka siarki z Minecrafta 26.2 na Forge 1.20.1."
+          ],
+          "en": [
+            "First release: the Sulfur Cube from Minecraft 26.2 for Forge 1.20.1."
+          ]
+        }
+      }
+    ]
+  },
+  "reimagined-intro": {
+    "name": "Reimagined Intro",
+    "modId": "reimagined_intro",
+    "loader": "forge",
+    "minecraft": "1.20.1",
+    "versions": [
+      {
+        "version": "4.0.0",
+        "date": "2026-11-29",
+        "notes": {
+          "uk": [
+            "Порт оригінальної версії 4.0.0 (NeoForge 1.21.1) на Forge 1.20.1."
+          ],
+          "pl": [
+            "Port oryginalnej wersji 4.0.0 (NeoForge 1.21.1) na Forge 1.20.1."
+          ],
+          "en": [
+            "Port of the original 4.0.0 (NeoForge 1.21.1) to Forge 1.20.1."
+          ]
+        }
+      }
+    ]
+  },
+  "free-launcher": {
+    "name": "FreeLauncher",
+    "versions": [
+      {
+        "version": "1.0.1",
+        "date": "2026-11-29",
+        "notes": {
+          "uk": [
+            "Перший публічний реліз: профілі, Vanilla/Forge/NeoForge/Fabric/Quilt, моди з Modrinth, офлайн- і Microsoft-акаунти, резервні копії світів."
+          ],
+          "pl": [
+            "Pierwsze publiczne wydanie: profile, Vanilla/Forge/NeoForge/Fabric/Quilt, mody z Modrinth, konta offline i Microsoft, kopie zapasowe światów."
+          ],
+          "en": [
+            "First public release: profiles, Vanilla/Forge/NeoForge/Fabric/Quilt, mods from Modrinth, offline and Microsoft accounts, world backups."
+          ]
+        }
+      }
+    ]
+  }
+}
