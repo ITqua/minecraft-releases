@@ -122,6 +122,16 @@
           "en": [
             "Port of the original 4.0.0 (NeoForge 1.21.1) to Forge 1.20.1."
           ]
+        },
+        "zip": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/reimagined-intro-4.0.0/reimagined-intro-forge-1.20.1.zip",
+          "size": 105815356,
+          "sha256": "731f2da739ac4e714b4560cc8c465eab3c4ad3073eba3f94ab8cf944819aed7d"
+        },
+        "jar": {
+          "url": "https://github.com/ITqua/minecraft-releases/releases/download/reimagined-intro-4.0.0/reimagined-intro-forge-1.20.1-4.0.0.jar",
+          "size": 105837841,
+          "sha512": "03dc67265b46a65e701b50a7cab39e21b59832eeb83b6da95c65662168ee2ac71181c5607f8a5e53ee4a8d12ff6e81bb36c5cd2a0d1b1a79997c3a48ed98aa70"
         }
       }
     ]
